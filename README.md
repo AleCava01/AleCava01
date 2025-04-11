@@ -5,8 +5,7 @@
 </p>
 
 ## 🔥 About Me
-- 🎓 MEng Mathematical Engineering - Statistical Learning track at Politecnico di Milano  
-- 🎓 BEng Management Engineering at Politecnico di Milano  
+- 🎓 Mathematical Engineering - Statistical Learning track at Politecnico di Milano  
 - 📍 Milan, Italy
 ## 🛠️ Tech Stack
 
