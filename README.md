@@ -1,9 +1,5 @@
 <h1 align="center"> Ciao 👋, I'm Alessandro </h1>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/6be20c3f-206a-42a1-96dc-d69e2b9a954f" alt="giphy-min" width="300"/>
-</p>
-
 ## 🔥 About Me
 - 🎓 Mathematical Engineering - Statistical Learning track at Politecnico di Milano  
 - 📍 Milan, Italy
