@@ -1,38 +1,28 @@
-<h1 align="center"> Ciao 👋, I'm Alessandro </h1>
+<div align="center">
 
-## 🔥 About Me
-- 🎓 Mathematical Engineering - Statistical Learning track at Politecnico di Milano  
-- 📍 Milan, Italy
-## 🛠️ Tech Stack
+# Ciao 👋, I'm Alessandro
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" width="50" height="50"/>
-  &nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/LaTeX_logo.svg" alt="LaTeX" width="50" height="50"/>
-</p>
+**Mathematical Engineering (Statistical Learning) @ Politecnico di Milano**  
+📍 Milan, Italy
 
-## 🚀 Contacts
-- 💼 [LinkedIn](https://www.linkedin.com/in/alecavalieri)  
-- ✉️ Contattami su [email](mailto:alecavalieri01@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alecavalieri)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alecavalieri01@gmail.com)
+
+</div>
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+| Category | Tools & Languages |
+| :--- | :--- |
+| **Daily Drivers** | Python, C, C++ |
+| **Data & Scientific** | R (RStudio), MATLAB, SQL, Jupyter |
+| **Other & DevOps** | Java (Eclipse), Docker, Git / GitHub, PlatformIO |
+| **Workflow & Docs** | VS Code (WSL), Notion, LaTeX (Overleaf), Markdown |
+
+<details>
+  <summary>🪦 <b>Retired / Abandoned</b> (click to expand)</summary>
+  <br>
+  Technologies I've used in the past and happily left behind: <b>PHP</b>, <b>HTML/CSS</b>, <b>JavaScript</b>.
+</details>
