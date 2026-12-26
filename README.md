@@ -62,7 +62,7 @@
 | Category | Tools & Languages |
 | :--- | :--- |
 | **Daily Drivers** | Python, C, C++ |
-| **Data & Scientific** | R (RStudio), MATLAB, SQL, Jupyter |
+| **Data & Scientific** | R (RStudio), MATLAB, SQL, Colab |
 | **Other & DevOps** | Java (Eclipse), Docker, Git / GitHub, PlatformIO |
 | **Workflow & Docs** | VS Code (WSL), Notion, LaTeX (Overleaf), Markdown |
 
